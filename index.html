@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self';
+             script-src 'self';
+             style-src 'self' 'unsafe-inline';
+             img-src 'self' https://images.unsplash.com https://ui-avatars.com;
+             form-action https://formspree.io;
+             frame-src https://www.google.com;
+             connect-src https://formspree.io;">
+  <meta name="description" content="Restaurante El Olivo — Gastronomía mediterránea auténtica en Lima. Reserva tu mesa y vive la experiencia del Mediterráneo.">
+  <meta name="keywords" content="restaurante mediterráneo lima, gastronomía mediterránea, eventos privados, reservas lima, comida griega">
+  <meta name="author" content="Zirpex — Proyecto de demostración">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Restaurante El Olivo — Sabores del Mediterráneo en Lima</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/mobile.css">
+</head>
+<body>
+
+  <!-- Barra de navegación sticky -->
+  <nav id="navbar" class="navbar" role="navigation" aria-label="Navegación principal">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Restaurante El Olivo — Inicio">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <circle cx="16" cy="16" r="15" fill="#3a6b4a"/>
+          <ellipse cx="16" cy="13" rx="7" ry="9" fill="#2d5a3d"/>
+          <ellipse cx="16" cy="13" rx="3.5" ry="5" fill="#4a7c59"/>
+          <circle cx="16" cy="23" r="3" fill="#c9a84c"/>
+          <path d="M16 10 Q18 7 20 9" stroke="#6aaa80" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+          <path d="M16 10 Q14 7 12 9" stroke="#6aaa80" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+        </svg>
+        <span class="logo-text">El Olivo</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#servicios" class="nav-link">Servicios</a></li>
+        <li><a href="#menu" class="nav-link">Menú</a></li>
+        <li><a href="#testimonios" class="nav-link">Reseñas</a></li>
+        <li><a href="#contacto" class="btn-nav">Reservar Mesa</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger"
+              aria-label="Abrir menú de navegación"
+              aria-expanded="false"
+              aria-controls="navLinks">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section id="hero" class="hero" aria-label="Sección principal">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">Gastronomía Mediterránea en Lima</p>
+        <h1 class="hero-title">Sabores del Mediterráneo<br>en el corazón de Lima</h1>
+        <p class="hero-subtitle">Ingredientes frescos, recetas centenarias y una experiencia culinaria única que te transportará al Mediterráneo sin salir de Miraflores.</p>
+        <div class="hero-ctas">
+          <a href="#menu" class="btn btn-primary">Ver Nuestro Menú</a>
+          <a href="#contacto" class="btn btn-secondary">Reservar una Mesa</a>
+        </div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+          <path d="M12 5v14M5 12l7 7 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ===== SERVICIOS ===== -->
+    <section id="servicios" class="servicios section-padding" aria-label="Nuestros servicios">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">Lo que ofrecemos</p>
+          <h2 class="section-title">Una experiencia completa</h2>
+          <p class="section-subtitle">Desde la gastronomía hasta los eventos más especiales, cada detalle está pensado para tu satisfacción.</p>
+        </header>
+
+        <div class="servicios-grid">
+          <article class="servicio-card">
+            <div class="servicio-icon" aria-hidden="true">
+              <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+                <circle cx="28" cy="28" r="26" fill="#e8f5e9"/>
+                <path d="M20 22c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="#4a7c59" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                <line x1="14" y1="36" x2="42" y2="36" stroke="#4a7c59" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="18" y1="36" x2="18" y2="42" stroke="#4a7c59" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="38" y1="36" x2="38" y2="42" stroke="#4a7c59" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="28" y1="22" x2="28" y2="32" stroke="#4a7c59" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="22" y1="28" x2="34" y2="28" stroke="#4a7c59" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="servicio-title">Gastronomía Mediterránea</h3>
+            <p class="servicio-desc">Platos auténticos elaborados con ingredientes frescos de temporada y técnicas milenarias del Mediterráneo. Cada bocado es un viaje de sabores.</p>
+          </article>
+
+          <article class="servicio-card">
+            <div class="servicio-icon" aria-hidden="true">
+              <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+                <circle cx="28" cy="28" r="26" fill="#e8f5e9"/>
+                <path d="M28 16l3 6.5 7 1-5 4.9 1.2 7L28 32l-6.2 3.4 1.2-7-5-4.9 7-1z" stroke="#4a7c59" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                <line x1="20" y1="42" x2="36" y2="42" stroke="#4a7c59" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="servicio-title">Eventos Privados</h3>
+            <p class="servicio-desc">Celebra tus momentos especiales en nuestros salones privados. Bodas, cumpleaños y reuniones corporativas con menú personalizado y atención exclusiva.</p>
+          </article>
+
+          <article class="servicio-card">
+            <div class="servicio-icon" aria-hidden="true">
+              <svg width="56" height="56" viewBox="0 0 56 56" fill="none">
+                <circle cx="28" cy="28" r="26" fill="#e8f5e9"/>
+                <path d="M16 40V26l12-12 12 12v14H34V30H22v10H16z" stroke="#4a7c59" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                <rect x="24" y="30" width="8" height="10" rx="1" stroke="#4a7c59" stroke-width="2.5" fill="none"/>
+              </svg>
+            </div>
+            <h3 class="servicio-title">Ambiente Acogedor</h3>
+            <p class="servicio-desc">Decoración inspirada en el Mediterráneo, música ambiental en vivo los fines de semana y una terraza al aire libre para veladas inolvidables.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MENÚ ===== -->
+    <section id="menu" class="menu section-padding" aria-label="Nuestro menú" data-demo="true">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">Nuestros platos</p>
+          <h2 class="section-title">Una selección del Mediterráneo</h2>
+          <p class="section-subtitle">Cada plato es una historia. Descubre nuestras especialidades elaboradas con ingredientes frescos cada día.</p>
+        </header>
+
+        <div class="menu-grid">
+
+          <article class="menu-card" data-demo="true">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80"
+                   alt="Paella valenciana con mariscos frescos sobre arroz azafranado" loading="lazy" class="menu-img">
+              <span class="menu-tag">Especialidad</span>
+            </div>
+            <div class="menu-info">
+              <h3 class="menu-name">Paella Valenciana</h3>
+              <p class="menu-desc">Arroz de grano corto con azafrán puro, mariscos frescos del día, pollo de campo y verduras de temporada.</p>
+              <span class="menu-price">S/ 45</span>
+            </div>
+          </article>
+
+          <article class="menu-card" data-demo="true">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80"
+                   alt="Hummus artesanal en bol con aceite de oliva y pan pita tostado" loading="lazy" class="menu-img">
+            </div>
+            <div class="menu-info">
+              <h3 class="menu-name">Hummus Artesanal</h3>
+              <p class="menu-desc">Garbanzos molidos al momento con tahini, limón, ajo y aceite de oliva extra virgen. Servido con pan pita tostado.</p>
+              <span class="menu-price">S/ 22</span>
+            </div>
+          </article>
+
+          <article class="menu-card" data-demo="true">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600&q=80"
+                   alt="Brochetas de cordero a la parrilla con hierbas mediterráneas" loading="lazy" class="menu-img">
+              <span class="menu-tag">Popular</span>
+            </div>
+            <div class="menu-info">
+              <h3 class="menu-name">Brochetas de Cordero</h3>
+              <p class="menu-desc">Cordero tierno marinado en hierbas mediterráneas, asado al carbón y acompañado de tzatziki y pan de pita.</p>
+              <span class="menu-price">S/ 55</span>
+            </div>
+          </article>
+
+          <article class="menu-card" data-demo="true">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80"
+                   alt="Ensalada Niçoise fresca con hojas verdes, tomates cherry y aceitunas" loading="lazy" class="menu-img">
+            </div>
+            <div class="menu-info">
+              <h3 class="menu-name">Ensalada Niçoise</h3>
+              <p class="menu-desc">Hojas frescas, atún sellado, aceitunas de Kalamata, tomates cherry y aderezo de anchoas con alcaparras.</p>
+              <span class="menu-price">S/ 38</span>
+            </div>
+          </article>
+
+          <article class="menu-card" data-demo="true">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1574484284002-952d92456975?auto=format&fit=crop&w=600&q=80"
+                   alt="Moussaka clásica griega con berenjena horneada y queso gratinado" loading="lazy" class="menu-img">
+            </div>
+            <div class="menu-info">
+              <h3 class="menu-name">Moussaka Clásica</h3>
+              <p class="menu-desc">Berenjenas horneadas en capas con carne de cordero, salsa béchamel cremosa y queso gratinado al horno.</p>
+              <span class="menu-price">S/ 48</span>
+            </div>
+          </article>
+
+          <article class="menu-card" data-demo="true">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=600&q=80"
+                   alt="Tiramisú de limón con mascarpone y decoración de cacao en polvo" loading="lazy" class="menu-img">
+              <span class="menu-tag">Postre</span>
+            </div>
+            <div class="menu-info">
+              <h3 class="menu-name">Tiramisú de Limón</h3>
+              <p class="menu-desc">Variación cítrica del clásico italiano con limón amalfi, mascarpone artesanal y cacao amargo importado.</p>
+              <span class="menu-price">S/ 28</span>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="menu-cta">
+          <a href="#contacto" class="btn btn-primary">Reservar para probarlos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIOS ===== -->
+    <section id="testimonios" class="testimonios section-padding" aria-label="Reseñas de clientes" data-demo="true">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">Lo que dicen nuestros clientes</p>
+          <h2 class="section-title">Experiencias que hablan por sí solas</h2>
+          <p class="section-subtitle section-demo-note" data-demo="true">Reseñas de demostración — contenido ficticio creado por Zirpex.</p>
+        </header>
+
+        <div class="testimonios-grid">
+
+          <blockquote class="testimonio-card" data-demo="true">
+            <div class="testimonio-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="testimonio-text">"La paella es simplemente extraordinaria. Nunca pensé encontrar una gastronomía mediterránea tan auténtica en Lima. El ambiente es mágico y el servicio, impecable."</p>
+            <footer class="testimonio-footer">
+              <img src="https://ui-avatars.com/api/?name=Maria+Garcia&background=4a7c59&color=fff&size=96&bold=true&font-size=0.4"
+                   alt="Foto de María García" class="testimonio-avatar" width="48" height="48">
+              <div class="testimonio-author">
+                <strong class="testimonio-name">María García</strong>
+                <span class="testimonio-role">Cliente habitual</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonio-card" data-demo="true">
+            <div class="testimonio-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="testimonio-text">"Celebramos el aniversario de la empresa aquí y fue una experiencia increíble. El salón privado, el menú personalizado y la atención del personal superaron todas las expectativas."</p>
+            <footer class="testimonio-footer">
+              <img src="https://ui-avatars.com/api/?name=Carlos+Rodriguez&background=c9a84c&color=fff&size=96&bold=true&font-size=0.4"
+                   alt="Foto de Carlos Rodríguez" class="testimonio-avatar" width="48" height="48">
+              <div class="testimonio-author">
+                <strong class="testimonio-name">Carlos Rodríguez</strong>
+                <span class="testimonio-role">Gerente de empresa</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonio-card" data-demo="true">
+            <div class="testimonio-stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <p class="testimonio-text">"Las brochetas de cordero son los mejores que he probado fuera de Grecia. La terraza al atardecer crea una atmósfera perfecta. Ya tengo reserva para el próximo mes."</p>
+            <footer class="testimonio-footer">
+              <img src="https://ui-avatars.com/api/?name=Ana+Martinez&background=8b4513&color=fff&size=96&bold=true&font-size=0.4"
+                   alt="Foto de Ana Martínez" class="testimonio-avatar" width="48" height="48">
+              <div class="testimonio-author">
+                <strong class="testimonio-name">Ana Martínez</strong>
+                <span class="testimonio-role">Foodie y viajera</span>
+              </div>
+            </footer>
+          </blockquote>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACTO ===== -->
+    <section id="contacto" class="contacto section-padding" aria-label="Reservas y contacto">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-eyebrow">Contáctanos</p>
+          <h2 class="section-title">Reserva tu experiencia</h2>
+          <p class="section-subtitle">Escríbenos para reservar tu mesa o consultar sobre nuestros eventos privados. Te respondemos en menos de 24 horas.</p>
+        </header>
+
+        <div class="contacto-layout">
+
+          <!-- Formulario — reemplazar YOUR_FORM_ID con el ID de Formspree antes del deploy -->
+          <div class="contacto-form-wrap">
+            <form id="contactForm"
+                  action="https://formspree.io/f/YOUR_FORM_ID"
+                  method="POST"
+                  class="contacto-form"
+                  novalidate
+                  aria-label="Formulario de reserva y contacto">
+
+              <!-- Honeypot anti-spam — NO mover ni eliminar; oculto vía inline style -->
+              <input type="text" name="_gotcha" style="display:none" tabindex="-1" aria-hidden="true">
+
+              <div class="form-group">
+                <label for="nombre" class="form-label">Nombre completo <span aria-hidden="true">*</span></label>
+                <input type="text"
+                       id="nombre"
+                       name="nombre"
+                       class="form-input"
+                       required
+                       maxlength="100"
+                       autocomplete="name"
+                       placeholder="Tu nombre completo"
+                       aria-required="true"
+                       aria-describedby="nombreError">
+                <span class="form-error" id="nombreError" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Correo electrónico <span aria-hidden="true">*</span></label>
+                <input type="email"
+                       id="email"
+                       name="email"
+                       class="form-input"
+                       required
+                       maxlength="254"
+                       autocomplete="email"
+                       placeholder="tucorreo@ejemplo.com"
+                       aria-required="true"
+                       aria-describedby="emailError">
+                <span class="form-error" id="emailError" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="mensaje" class="form-label">Mensaje <span aria-hidden="true">*</span></label>
+                <textarea id="mensaje"
+                          name="mensaje"
+                          class="form-input form-textarea"
+                          required
+                          maxlength="500"
+                          rows="5"
+                          placeholder="Cuéntanos la fecha, número de personas y cualquier requerimiento especial..."
+                          aria-required="true"
+                          aria-describedby="mensajeError charCount"></textarea>
+                <span class="form-char-count" id="charCount" aria-live="polite">0 / 500</span>
+                <span class="form-error" id="mensajeError" role="alert" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" id="submitBtn" class="btn btn-primary btn-submit">
+                <span class="btn-text">Enviar mensaje</span>
+                <span class="btn-loading" hidden aria-hidden="true">Enviando...</span>
+              </button>
+
+              <div id="formSuccess" class="form-success" hidden role="status" aria-live="polite">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <circle cx="10" cy="10" r="9" stroke="#27ae60" stroke-width="2"/>
+                  <path d="M6 10l3 3 5-5" stroke="#27ae60" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                ¡Mensaje enviado con éxito! Te contactaremos pronto.
+              </div>
+
+              <div id="formErrorMsg" class="form-error-msg" hidden role="alert" aria-live="polite">
+                Hubo un error al enviar el mensaje. Por favor intenta nuevamente.
+              </div>
+
+            </form>
+          </div>
+
+          <!-- Información de contacto -->
+          <div class="contacto-info">
+            <div class="info-block">
+              <h3 class="info-title">Información de contacto</h3>
+              <ul class="info-list" role="list">
+                <li class="info-item">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M10 1C6.69 1 4 3.69 4 7c0 4.5 6 12 6 12s6-7.5 6-12c0-3.31-2.69-6-6-6zm0 8a2 2 0 110-4 2 2 0 010 4z" fill="#4a7c59"/>
+                  </svg>
+                  <span>Av. Mediterránea 450, Miraflores<br>Lima, Perú</span>
+                </li>
+                <li class="info-item">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M3 5a2 2 0 012-2h2.5a1 1 0 01.95.68l1.5 3a1 1 0 01-.23 1.14l-1 .9a8 8 0 004.56 4.56l.9-1a1 1 0 011.14-.23l3 1.5a1 1 0 01.68.95V15a2 2 0 01-2 2C7.1 17 3 12.9 3 5z" fill="#4a7c59"/>
+                  </svg>
+                  <span>+51 1 234-5678</span>
+                </li>
+                <li class="info-item">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <rect x="2" y="4" width="16" height="12" rx="2" stroke="#4a7c59" stroke-width="2" fill="none"/>
+                    <path d="M2 7l8 5 8-5" stroke="#4a7c59" stroke-width="2" stroke-linecap="round" fill="none"/>
+                  </svg>
+                  <span>contacto@restauranteelolivo.pe</span>
+                </li>
+                <li class="info-item">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <circle cx="10" cy="10" r="8" stroke="#4a7c59" stroke-width="2"/>
+                    <path d="M10 6v4l2.5 2.5" stroke="#4a7c59" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <span>Lunes a Domingo<br>12:00 pm — 10:00 pm</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Mapa de referencia en Miraflores, Lima (ubicación ficticia) -->
+            <div class="map-wrap">
+              <iframe
+                title="Referencia de ubicación en Miraflores, Lima"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.574978559823!2d-77.03089484963184!3d-12.118554891459986!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c812c9a97869%3A0x3cb4a16c87ec8e6d!2sMiraflores!5e0!3m2!1ses!2spe!4v1620000000000!5m2!1ses!2spe"
+                width="100%"
+                height="260"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                aria-label="Mapa de referencia de ubicación en Miraflores, Lima">
+              </iframe>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo" aria-label="El Olivo — Volver al inicio">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <circle cx="16" cy="16" r="15" fill="#c9a84c"/>
+              <ellipse cx="16" cy="13" rx="7" ry="9" fill="#a88530"/>
+              <circle cx="16" cy="23" r="3" fill="#e8c96a"/>
+            </svg>
+            <span class="footer-logo-text">El Olivo</span>
+          </a>
+          <p class="footer-tagline">Gastronomía mediterránea auténtica<br>en el corazón de Lima.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Navegación del sitio">
+          <h4 class="footer-nav-title">Sitio</h4>
+          <ul role="list">
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#menu">Menú</a></li>
+            <li><a href="#testimonios">Reseñas</a></li>
+            <li><a href="#contacto">Reservar</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-nav" aria-label="Información legal">
+          <h4 class="footer-nav-title">Legal</h4>
+          <ul role="list">
+            <li><a href="legal/terminos-de-servicio.html">Términos de Servicio</a></li>
+            <li><a href="legal/politica-de-privacidad.html">Política de Privacidad</a></li>
+            <li><a href="legal/aviso-cookies.html">Aviso de Cookies</a></li>
+            <li><a href="legal/disclaimer-demo.html">Disclaimer Demo</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Disclaimer visible del proyecto demo — obligatorio -->
+      <div class="footer-disclaimer">
+        <p>Este sitio web es un proyecto de demostración desarrollado por Zirpex. El Restaurante El Olivo es un cliente ficticio creado con fines de portafolio. Ningún dato de contacto es real. Zirpex no asume responsabilidad alguna por el uso de este sitio con fines distintos a la evaluación de sus capacidades de desarrollo.</p>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2025 Desarrollado por <a href="https://zirpex.com" target="_blank" rel="noopener noreferrer">Zirpex</a>. Proyecto de demostración.</p>
+        <p class="footer-made">Hecho con cuidado en Lima, Perú.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== BANNER DE COOKIES ===== -->
+  <div id="cookie-banner"
+       class="cookie-banner"
+       role="dialog"
+       aria-modal="true"
+       aria-label="Consentimiento de cookies"
+       aria-describedby="cookieBannerDesc"
+       hidden>
+    <div class="cookie-banner-content">
+      <p id="cookieBannerDesc" class="cookie-text">
+        Usamos cookies para mejorar tu experiencia de navegación. Al continuar, aceptas nuestra
+        <a href="legal/politica-de-privacidad.html">Política de Privacidad</a> y
+        <a href="legal/aviso-cookies.html">Aviso de Cookies</a>.
+      </p>
+      <div class="cookie-actions">
+        <button id="cookieReject" class="btn-cookie-outline">Solo esenciales</button>
+        <button id="cookieAccept" class="btn-cookie-primary">Aceptar todas</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/sanitize.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

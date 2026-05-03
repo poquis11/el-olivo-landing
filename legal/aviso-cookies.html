@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self';
+             script-src 'self';
+             style-src 'self' 'unsafe-inline';
+             img-src 'self' https://images.unsplash.com https://ui-avatars.com;
+             form-action https://formspree.io;
+             frame-src https://www.google.com;
+             connect-src https://formspree.io;">
+  <meta name="description" content="Aviso de Cookies — Restaurante El Olivo. Proyecto de demostración por Zirpex.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Aviso de Cookies — Restaurante El Olivo</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/mobile.css">
+  <style>
+    .legal-page { padding-top: var(--nav-height); min-height: 80vh; }
+    .legal-hero {
+      background: var(--color-primary-dark);
+      color: var(--color-white);
+      padding: var(--spacing-xl) 0 var(--spacing-lg);
+    }
+    .legal-hero h1 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin-bottom: var(--spacing-xs); }
+    .legal-hero p  { opacity: 0.7; font-size: 0.9rem; }
+    .legal-content {
+      padding: var(--spacing-xl) 0;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .legal-content h2 {
+      font-size: 1.2rem;
+      color: var(--color-primary-dark);
+      margin: var(--spacing-lg) 0 var(--spacing-xs);
+      font-family: var(--font-heading);
+    }
+    .legal-content p  { color: var(--color-text-light); margin-bottom: var(--spacing-sm); line-height: 1.75; font-size: 0.95rem; }
+    .legal-content ul { padding-left: var(--spacing-md); color: var(--color-text-light); margin-bottom: var(--spacing-sm); }
+    .legal-content ul li { margin-bottom: 0.4rem; font-size: 0.95rem; line-height: 1.65; }
+    .cookie-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: var(--spacing-md);
+      font-size: 0.9rem;
+    }
+    .cookie-table th {
+      background: var(--color-bg-alt);
+      color: var(--color-primary-dark);
+      font-weight: 600;
+      padding: 0.6rem 0.9rem;
+      text-align: left;
+      border: 1px solid var(--color-border);
+    }
+    .cookie-table td {
+      padding: 0.6rem 0.9rem;
+      border: 1px solid var(--color-border);
+      color: var(--color-text-light);
+      vertical-align: top;
+    }
+    .demo-aviso {
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      border-radius: var(--radius);
+      padding: var(--spacing-sm) var(--spacing-md);
+      margin-bottom: var(--spacing-lg);
+      font-size: 0.875rem;
+      color: #92400e;
+    }
+    .cookie-reset-btn {
+      margin-top: var(--spacing-sm);
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+
+  <nav id="navbar" class="navbar scrolled" role="navigation" aria-label="Navegación principal">
+    <div class="nav-container">
+      <a href="../index.html" class="nav-logo" aria-label="El Olivo — Inicio">
+        <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <circle cx="16" cy="16" r="15" fill="#3a6b4a"/>
+          <ellipse cx="16" cy="13" rx="7" ry="9" fill="#2d5a3d"/>
+          <circle cx="16" cy="23" r="3" fill="#c9a84c"/>
+        </svg>
+        <span class="logo-text">El Olivo</span>
+      </a>
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="../index.html#servicios" class="nav-link">Servicios</a></li>
+        <li><a href="../index.html#menu" class="nav-link">Menú</a></li>
+        <li><a href="../index.html#contacto" class="btn-nav">Reservar Mesa</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </nav>
+
+  <main class="legal-page">
+    <div class="legal-hero">
+      <div class="container">
+        <h1>Aviso de Cookies</h1>
+        <p>Última actualización: mayo de 2025</p>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="legal-content" data-demo="true">
+        <div class="demo-aviso">
+          <strong>Aviso:</strong> Este documento es parte de un proyecto de demostración desarrollado por Zirpex. El Restaurante El Olivo es un cliente ficticio. Este texto no tiene validez legal real.
+        </div>
+
+        <h2>¿Qué son las cookies?</h2>
+        <p>Las cookies son pequeños archivos de texto que los sitios web almacenan en tu navegador cuando los visitas. Se utilizan para recordar tus preferencias, mejorar tu experiencia de navegación y proporcionar funcionalidades esenciales al sitio.</p>
+
+        <h2>Cookies que utilizamos</h2>
+        <p>Este sitio utiliza exclusivamente las siguientes cookies, todas de origen propio (first-party):</p>
+
+        <table class="cookie-table">
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Tipo</th>
+              <th>Finalidad</th>
+              <th>Duración</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>cookies_accepted</code></td>
+              <td>Esencial</td>
+              <td>Almacena tu preferencia de consentimiento de cookies para no mostrar el banner en visitas posteriores.</td>
+              <td>Persistente (localStorage)</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p>No utilizamos cookies de seguimiento (tracking), cookies publicitarias ni cookies de terceros de analítica (como Google Analytics).</p>
+
+        <h2>Cookies esenciales vs. opcionales</h2>
+        <p>Las <strong>cookies esenciales</strong> son necesarias para el funcionamiento básico del Sitio. No requieren tu consentimiento previo y no pueden desactivarse. La cookie <code>cookies_accepted</code> entra en esta categoría.</p>
+        <p>Actualmente, no utilizamos cookies opcionales (analítica, marketing o funcionales de terceros).</p>
+
+        <h2>Cómo gestionar tus preferencias</h2>
+        <p>Puedes retirar tu consentimiento o gestionar las cookies en cualquier momento:</p>
+        <ul>
+          <li><strong>Desde el navegador:</strong> Puedes borrar las cookies almacenadas en la configuración de tu navegador (Configuración → Privacidad → Borrar datos de navegación).</li>
+          <li><strong>Desde esta página:</strong> Haz clic en el botón de abajo para restablecer tu preferencia de cookies.</li>
+        </ul>
+
+        <div class="cookie-reset-btn">
+          <button id="resetCookieConsent" class="btn btn-primary" style="font-size:0.9rem; padding:0.65rem 1.4rem;">
+            Restablecer preferencia de cookies
+          </button>
+        </div>
+
+        <h2>Cambios en este aviso</h2>
+        <p>Podemos actualizar este Aviso de Cookies periódicamente. Te notificaremos sobre cambios relevantes mostrando de nuevo el banner de consentimiento. La fecha de actualización siempre aparece al inicio de esta página.</p>
+
+        <h2>Más información</h2>
+        <p>Para cualquier consulta sobre el uso de cookies, consulta nuestra <a href="politica-de-privacidad.html">Política de Privacidad</a> o escríbenos a través del <a href="../index.html#contacto">formulario de contacto</a>.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top" style="grid-template-columns: 1fr; padding: var(--spacing-xl) 0 var(--spacing-md);">
+        <nav class="footer-nav" aria-label="Legal">
+          <h4 class="footer-nav-title">Legal</h4>
+          <ul role="list" style="flex-direction: row; flex-wrap: wrap; gap: 0.75rem;">
+            <li><a href="terminos-de-servicio.html">Términos de Servicio</a></li>
+            <li><a href="politica-de-privacidad.html">Política de Privacidad</a></li>
+            <li><a href="aviso-cookies.html">Aviso de Cookies</a></li>
+            <li><a href="disclaimer-demo.html">Disclaimer Demo</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-disclaimer">
+        <p>Este sitio web es un proyecto de demostración desarrollado por Zirpex. El Restaurante El Olivo es un cliente ficticio creado con fines de portafolio. Ningún dato de contacto es real. Zirpex no asume responsabilidad alguna por el uso de este sitio con fines distintos a la evaluación de sus capacidades de desarrollo.</p>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2025 Desarrollado por <a href="https://zirpex.com" target="_blank" rel="noopener noreferrer">Zirpex</a>. Proyecto de demostración.</p>
+        <p class="footer-made">Hecho con cuidado en Lima, Perú.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="cookie-banner" class="cookie-banner" role="dialog" aria-modal="true" aria-label="Consentimiento de cookies" aria-describedby="cookieBannerDesc" hidden>
+    <div class="cookie-banner-content">
+      <p id="cookieBannerDesc" class="cookie-text">
+        Usamos cookies para mejorar tu experiencia. Al continuar, aceptas nuestra
+        <a href="politica-de-privacidad.html">Política de Privacidad</a> y
+        <a href="aviso-cookies.html">Aviso de Cookies</a>.
+      </p>
+      <div class="cookie-actions">
+        <button id="cookieReject" class="btn-cookie-outline">Solo esenciales</button>
+        <button id="cookieAccept" class="btn-cookie-primary">Aceptar todas</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../assets/js/sanitize.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

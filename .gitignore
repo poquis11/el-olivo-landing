@@ -1,0 +1,54 @@
+# =====================================================
+# .gitignore — Restaurante El Olivo
+# Zirpex Agency | Proyecto de demostración
+# =====================================================
+
+# Variables de entorno y credenciales
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+credentials.json
+secrets.json
+
+# Sistemas operativos
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Node (aunque no se usa npm, prevención)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Logs
+*.log
+logs/
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build / distribución
+dist/
+build/
+.cache/
+
+# Imágenes locales originales (subir solo las optimizadas)
+assets/img/raw/
+assets/img/originals/
+
+# Archivos temporales
+*.tmp
+*.bak

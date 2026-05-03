@@ -1,0 +1,198 @@
+/* =====================================================
+   RESTAURANTE EL OLIVO — Media queries responsive
+   Mobile-first | Breakpoints: 1024px, 768px, 480px
+   ===================================================== */
+
+/* ---- Tablet grande (≤ 1024px) ---- */
+@media (max-width: 1024px) {
+
+  .servicios-grid,
+  .menu-grid,
+  .testimonios-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .contacto-layout {
+    gap: var(--spacing-lg);
+  }
+}
+
+/* ---- Tablet / Mobile (≤ 768px) ---- */
+@media (max-width: 768px) {
+
+  /* Hamburger visible */
+  .hamburger { display: flex; }
+
+  /* Menú de navegación mobile */
+  .nav-links {
+    position: fixed;
+    top: var(--nav-height);
+    left: 0;
+    right: 0;
+    background: rgba(250, 248, 242, 0.98);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    flex-direction: column;
+    align-items: stretch;
+    padding: var(--spacing-xs) var(--spacing-md) var(--spacing-md);
+    gap: 0;
+    border-bottom: 1px solid var(--color-border);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-110%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform var(--transition-slow), opacity var(--transition);
+    z-index: 999;
+  }
+
+  .nav-links.open {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: all;
+  }
+
+  .nav-links li { border-bottom: 1px solid var(--color-border); }
+  .nav-links li:last-child { border-bottom: none; }
+
+  .nav-link {
+    display: block;
+    padding: 0.9rem var(--spacing-sm);
+    font-size: 1rem;
+  }
+
+  .nav-link::after { display: none; }
+
+  .btn-nav {
+    display: block;
+    text-align: center;
+    margin: var(--spacing-sm) 0;
+    padding: 0.8rem;
+    font-size: 0.95rem;
+  }
+
+  /* Animación hamburger → X */
+  .hamburger.open .hamburger-line:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+  .hamburger.open .hamburger-line:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+  .hamburger.open .hamburger-line:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  /* Hero: quitar parallax en mobile (rendimiento) */
+  .hero {
+    background-attachment: scroll;
+    min-height: 100svh;
+  }
+
+  .hero-ctas {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-ctas .btn {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  /* Grids a 1 columna */
+  .servicios-grid,
+  .menu-grid,
+  .testimonios-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Contacto vertical */
+  .contacto-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-submit {
+    width: 100%;
+  }
+
+  /* Footer */
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+    padding-top: var(--spacing-xl);
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.5rem;
+  }
+}
+
+/* ---- Mobile pequeño (≤ 480px) ---- */
+@media (max-width: 480px) {
+
+  :root {
+    --spacing-2xl: 4rem;
+    --spacing-xl:  2.5rem;
+  }
+
+  .nav-container {
+    padding: 0 var(--spacing-sm);
+  }
+
+  .section-header {
+    margin-bottom: var(--spacing-lg);
+  }
+
+  /* Cookie banner ocupa todo el ancho abajo */
+  .cookie-banner {
+    bottom: 0;
+    left: 0;
+    right: 0;
+    transform: none;
+    width: 100%;
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    border-bottom: none;
+    padding: var(--spacing-md);
+  }
+
+  .cookie-banner[hidden] { display: none; }
+
+  @keyframes deslizarArriba {
+    from {
+      opacity: 0;
+      transform: translateY(100%);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .cookie-actions {
+    flex-direction: column-reverse;
+  }
+
+  .btn-cookie-primary,
+  .btn-cookie-outline {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Hero en mobile muy pequeño */
+  .hero-title { font-size: 1.85rem; }
+  .hero-eyebrow { font-size: 0.72rem; }
+
+  /* Footer disclaimer */
+  .footer-disclaimer {
+    padding: var(--spacing-sm);
+  }
+}
