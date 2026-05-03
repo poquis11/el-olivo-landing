@@ -87,7 +87,6 @@ el-olivo-landing/
 │   ├── disclaimer-demo.html
 │   └── aviso-cookies.html
 ├── .gitignore
-├── CLAUDE.md
 ├── SECURITY.md
 ├── index.html
 └── README.md
